@@ -105,17 +105,7 @@
   height: 20px;
 }
 
-@media screen and (max-width: 1023px) {
-  .card__image {
-    aspect-ratio: 688 / 330;
-  }
-}
-
 @media screen and (max-width: 767px) {
-  .card__image {
-    aspect-ratio: 16 / 9;
-  }
-
   .card__tech-list {
     left: 10px;
     gap: 5px;
