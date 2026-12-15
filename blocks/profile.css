@@ -1,0 +1,146 @@
+.profile {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.profile__info {
+  flex: 1;
+  max-width: 793px;
+  padding-top: 49px;
+}
+
+.profile__name {
+  max-width: 600px;
+  margin: 0;
+  font-family: "Archivo Black", "Arial Black", sans-serif;
+  font-size: 72px;
+  font-weight: 400;
+  line-height: 1.08;
+}
+
+.profile__subtitle {
+  margin: 15px 0 0;
+  font-size: 18px;
+  line-height: 1.39;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.profile__description {
+  margin: 30px 0 0;
+  font-size: 18px;
+  line-height: 1.39;
+}
+
+.profile__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 30px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.profile__link {
+  display: inline-block;
+  padding-bottom: 10px;
+  background-image: linear-gradient(90deg, #4c1a97 0%, #6d6dff 100%);
+  background-position: left bottom;
+  background-size: 100% 5px;
+  background-repeat: no-repeat;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.39;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.profile__link:hover {
+  opacity: 0.5;
+}
+
+.profile__photo {
+  flex-shrink: 0;
+  width: 387px;
+  height: 500px;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 1023px) {
+  .profile__info {
+    padding-top: 0;
+  }
+
+  .profile__name {
+    font-size: 58px;
+    line-height: 1.09;
+  }
+
+  .profile__subtitle {
+    margin-top: 14px;
+  }
+
+  .profile__subtitle-part {
+    display: block;
+  }
+
+  .profile__separator {
+    display: none;
+  }
+
+  .profile__description {
+    margin-top: 20px;
+  }
+
+  .profile__links {
+    margin-top: 20px;
+  }
+
+  .profile__photo {
+    width: 216px;
+    height: 280px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .profile {
+    flex-direction: column-reverse;
+    gap: 30px;
+  }
+
+  .profile__info {
+    max-width: none;
+    width: 100%;
+  }
+
+  .profile__name {
+    font-size: 36px;
+    line-height: 1.08;
+  }
+
+  .profile__subtitle {
+    margin-top: 10px;
+    font-size: 16px;
+    line-height: 1.375;
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .profile__description {
+    font-size: 16px;
+    line-height: 1.375;
+  }
+
+  .profile__links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 30px;
+  }
+
+  .profile__photo {
+    width: 100%;
+    height: 280px;
+  }
+}

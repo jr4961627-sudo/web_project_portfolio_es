@@ -1,0 +1,29 @@
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin: 30px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social__link {
+  display: block;
+  transition: opacity 0.3s ease;
+}
+
+.social__link:hover {
+  opacity: 0.5;
+}
+
+.social__icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+@media screen and (max-width: 767px) {
+  .social {
+    gap: 40px;
+  }
+}

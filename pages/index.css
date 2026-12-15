@@ -1,0 +1,10 @@
+@import url("../vendor/normalize.css");
+@import url("../vendor/fonts.css");
+@import url("../blocks/page.css");
+@import url("../blocks/section-title.css");
+@import url("../blocks/profile.css");
+@import url("../blocks/skills.css");
+@import url("../blocks/projects.css");
+@import url("../blocks/card.css");
+@import url("../blocks/contact.css");
+@import url("../blocks/social.css");

@@ -1,0 +1,50 @@
+.skills {
+  margin-top: 100px;
+}
+
+.skills__list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 50px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills__item {
+  display: flex;
+}
+
+.skills__icon {
+  display: block;
+  width: 50px;
+  height: auto;
+}
+
+@media screen and (max-width: 1023px) {
+  .skills {
+    margin-top: 80px;
+  }
+
+  .skills__list {
+    margin-top: 40px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .skills {
+    margin-top: 60px;
+  }
+
+  .skills__list {
+    display: grid;
+    grid-template-columns: repeat(4, 30px);
+    justify-content: space-between;
+    row-gap: 30px;
+    margin-top: 30px;
+  }
+
+  .skills__icon {
+    width: 30px;
+  }
+}

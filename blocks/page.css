@@ -1,0 +1,67 @@
+.page {
+  min-width: 320px;
+  margin: 0;
+  background-color: #111;
+  background-image:
+    radial-gradient(
+      circle 460px at calc(50% + 363px) 390px,
+      rgba(109, 109, 255, 0.35),
+      rgba(109, 109, 255, 0) 100%
+    ),
+    radial-gradient(
+      circle 460px at 50% calc(100% - 173px),
+      rgba(109, 109, 255, 0.35),
+      rgba(109, 109, 255, 0) 100%
+    );
+  background-repeat: no-repeat;
+  color: #fff;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page__content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 120px 0;
+}
+
+@media screen and (max-width: 1023px) {
+  .page {
+    background-image:
+      radial-gradient(
+        circle 460px at calc(50% + 194px) 190px,
+        rgba(109, 109, 255, 0.35),
+        rgba(109, 109, 255, 0) 100%
+      ),
+      radial-gradient(
+        circle 460px at 50% calc(100% - 175px),
+        rgba(109, 109, 255, 0.35),
+        rgba(109, 109, 255, 0) 100%
+      );
+  }
+
+  .page__content {
+    padding: 40px 40px 0;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .page {
+    background-image:
+      radial-gradient(
+        circle 300px at 50% 160px,
+        rgba(109, 109, 255, 0.25),
+        rgba(109, 109, 255, 0) 100%
+      ),
+      radial-gradient(
+        circle 300px at 50% calc(100% - 159px),
+        rgba(109, 109, 255, 0.25),
+        rgba(109, 109, 255, 0) 100%
+      );
+  }
+
+  .page__content {
+    padding: 20px 20px 0;
+  }
+}
