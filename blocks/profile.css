@@ -66,6 +66,7 @@
   width: 387px;
   height: 500px;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 @media screen and (max-width: 1023px) {

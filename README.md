@@ -1,15 +1,15 @@
 # Portafolio personal (web_project_portfolio_es)
 
-Proyecto del Sprint 4 del curso de Desarrollo Web de TripleTen.
+Portafolio de **Jesús Rodríguez**, desarrollador web front-end en formación. Proyecto del Sprint 4 del programa de Desarrollo Web de TripleTen.
 
 ## Descripción del proyecto
 
 Sitio web de portafolio personal que funciona como tarjeta de presentación digital. La página incluye:
 
-- **Perfil:** nombre, puesto, una breve descripción profesional, foto y enlaces para descargar el CV, ir a GitHub y ponerse en contacto.
+- **Perfil:** nombre, puesto, una breve descripción profesional, foto y enlaces para descargar el CV en PDF, ir a GitHub y ponerse en contacto.
 - **Habilidades y herramientas:** iconos de las tecnologías que se dominan (HTML, CSS, JavaScript, Git, GitHub y ChatGPT).
-- **Proyectos destacados:** tarjetas con imagen, tecnologías usadas, descripción y enlaces a la demo en vivo y al repositorio.
-- **Contacto:** correo electrónico y enlaces a redes sociales.
+- **Proyectos destacados:** tarjetas con imagen, tecnologías usadas, descripción y enlaces a la demo en vivo y a GitHub (la cafetería Triple Espresso y el sitio de Refaccionaria Cumplido).
+- **Contacto:** correo electrónico y enlaces a Facebook, Instagram y X.
 
 El diseño es responsivo y se adapta a tres estados principales: escritorio (más de 1023px), tableta (hasta 1023px) y móvil (hasta 767px), según el brief de Figma (1440px, 768px y 320px).
 
